@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Dados gerados localmente (o CSV de exemplo vai para o repo; bancos locais não)
+*.db
+*.sqlite3
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
