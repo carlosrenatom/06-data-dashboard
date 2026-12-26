@@ -1,0 +1,4 @@
+[build]
+  base = "web-demo"
+  publish = "."
+  command = "cp ../src/analysis.py source.txt && cp ../data/sales.csv sales.csv"
